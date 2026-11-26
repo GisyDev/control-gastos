@@ -1,54 +1,111 @@
-<<<<<<< HEAD
-# React + TypeScript + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Control de Gastos](./docs/banner-azul.png)
 
-Currently, two official plugins are available:
+# 💸 Control de Gastos
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Organiza tu presupuesto, registra tus gastos y filtra por categoría para tener tus finanzas bajo control.**
 
-## Expanding the ESLint configuration
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Estado](https://img.shields.io/badge/Estado-En%20desarrollo-2563eb?style=for-the-badge)
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+</div>
 
-- Configure the top-level `parserOptions` property like this:
+---
 
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+## 📖 Acerca del proyecto
+
+**Control de Gastos** es una aplicación web hecha con **ReactJS** que te permite llevar un registro sencillo de tus gastos personales. Defines un presupuesto, añades gastos por categoría y la aplicación te muestra en tiempo real cuánto llevas gastado, cuánto te queda disponible y cuál ha sido tu mayor gasto.
+
+## ✨ Características
+
+- 💰 **Resumen del presupuesto** con cuatro indicadores: presupuesto, gastado, disponible y mayor gasto.
+- ➕ **Añadir gastos** con un botón flotante, indicando categoría, descripción, cantidad y fecha.
+- 🗂️ **Categorías con iconos y colores propios:**
+  | Categoría | Uso |
+  | --- | --- |
+  | 🔵 Ahorro | Dinero apartado |
+  | 🍎 Comida | Alimentación |
+  | 🏠 Casa | Hipoteca, alquiler, hogar |
+  | 🟢 Gastos Varios | Gastos que no encajan en otra categoría |
+  | ☕ Ocio | Cine, restaurantes, salidas |
+  | ➕ Salud | Gastos médicos |
+  | ▶️ Suscripciones | Netflix, Amazon Prime, etc. |
+- 🔍 **Filtro por categoría** para ver solo los gastos que te interesan.
+- 📅 **Fechas legibles** en español y cantidades con formato de moneda.
+
+## 🖼️ Vista previa
+
+![Captura de la aplicación](./docs/screenshot.png)
+
+## 🛠️ Tecnologías
+
+- [React](https://react.dev/)
+- JavaScript (ES6+)
+- CSS
+
+> ℹ️ Añade aquí el resto de librerías que uses (bundler, estilos, iconos, manejo de fechas, etc.).
+
+## 🚀 Instalación y uso
+
+### Requisitos
+
+- [Node.js](https://nodejs.org/) 18 o superior
+- npm (incluido con Node.js)
+
+### Pasos
+
+```bash
+# 1. Clona el repositorio
+git clone https://github.com/GisyDev/control-gastos.git
+
+# 2. Entra en la carpeta del proyecto
+cd control-gastos
+
+# 3. Instala las dependencias
+npm install
+
+# 4. Inicia el servidor de desarrollo
+npm run dev
 ```
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
+> Si tu proyecto usa Create React App, el último comando es `npm start`.
 
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
+Después abre en el navegador la dirección que aparezca en la terminal (normalmente `http://localhost:5173` o `http://localhost:3000`).
 
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
+### Generar la versión de producción
+
+```bash
+npm run build
 ```
-=======
-# control-gastos-ReactJS
->>>>>>> 6c266326d855d0c228609cdbd61a494580c382ba
+
+## 🗺️ Próximas mejoras
+
+- [ ] Editar y eliminar gastos
+- [ ] Guardar los datos de forma persistente
+- [ ] Gráficas de gasto por categoría
+- [ ] Modo oscuro
+- [ ] Exportar los gastos a CSV
+
+## 🤝 Contribuir
+
+Las contribuciones son bienvenidas:
+
+1. Haz un fork del proyecto
+2. Crea una rama para tu mejora (`git checkout -b mejora/nueva-funcionalidad`)
+3. Haz commit de tus cambios (`git commit -m "Añade nueva funcionalidad"`)
+4. Sube la rama (`git push origin mejora/nueva-funcionalidad`)
+5. Abre un Pull Request
+
+## 👤 Autor
+
+**GisyDev** · [GitHub](https://github.com/GisyDev)
+
+---
+
+<div align="center">
+
+⭐ Si te ha gustado el proyecto, ¡dale una estrella en GitHub!
+
+</div>
