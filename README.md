@@ -1,14 +1,18 @@
 <div align="center">
 
-![Control de Gastos](./docs/banner-azul.png)
+
 
 # 💸 Control de Gastos
 
 **Organiza tu presupuesto, registra tus gastos y filtra por categoría para tener tus finanzas bajo control.**
 
+![Control de Gastos](./docs/banner-azul.png)
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Estado](https://img.shields.io/badge/Estado-En%20desarrollo-2563eb?style=for-the-badge)
+![Context](https://img.shields.io/badge/Context%20API-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![useReducer](https://img.shields.io/badge/useReducer-7c3aed?style=for-the-badge&logo=react&logoColor=white)
+![Proyecto](https://img.shields.io/badge/Proyecto-De%20aprendizaje-2563eb?style=for-the-badge)
 
 </div>
 
@@ -17,6 +21,15 @@
 ## 📖 Acerca del proyecto
 
 **Control de Gastos** es una aplicación web hecha con **ReactJS** que te permite llevar un registro sencillo de tus gastos personales. Defines un presupuesto, añades gastos por categoría y la aplicación te muestra en tiempo real cuánto llevas gastado, cuánto te queda disponible y cuál ha sido tu mayor gasto.
+
+## 🎯 Propósito del proyecto
+
+Este proyecto tiene un **objetivo puramente educativo**: aprender React de forma práctica. Está pensado para practicar la gestión del estado global de una aplicación usando:
+
+- **Context API** para compartir el estado entre componentes sin pasar props manualmente (*prop drilling*).
+- **`useReducer`** para manejar la lógica del estado mediante acciones y un *reducer*, en lugar de varios `useState`.
+
+No pretende ser una aplicación de producción, sino un ejemplo para entender cómo funcionan estas herramientas y cómo se combinan.
 
 ## ✨ Características
 
@@ -42,6 +55,8 @@
 ## 🛠️ Tecnologías
 
 - [React](https://react.dev/)
+- [Context API](https://react.dev/learn/passing-data-deeply-with-context) para el estado global
+- [`useReducer`](https://react.dev/reference/react/useReducer) para gestionar las acciones sobre el estado
 - JavaScript (ES6+)
 - CSS
 
